@@ -1,0 +1,4 @@
+SELECT "PORT CODE", "DATE"
+FROM trade_data
+LIMIT 20;
+

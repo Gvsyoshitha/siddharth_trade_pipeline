@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "trade_db",
+            "database": "${workspaceFolder:siddharth_trade_pipeline}/data/trade_data.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
